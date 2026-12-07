@@ -23,3 +23,12 @@ parametar: ime
 parameta: prezime
 
 SLANI PODACI APP.PUT
+
+![alt text](image-1.png)
+
+8. moz-extension://ed79504f-e263-4ce9-83fb-206f1822ec1b/dist/index.html
+
+HEADERS: Content-type ; application/json
+parametar: id
+parametar: ime 
+parameta: prezime
